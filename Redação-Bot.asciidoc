@@ -1,0 +1,7 @@
+Redação Telegram Bot. BOT com múltiplas funções em PHP.
+
+- Dicas de Redação
+- Envio de redações
+- Ler Redações
+
+Mais informações: t.me/jotachannel
